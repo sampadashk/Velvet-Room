@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Elegant restaurant interior",
+      "imageUrl": "https://picsum.photos/seed/ember-hero/1920/1080",
+      "imageHint": "restaurant interior"
+    },
+    {
+      "id": "appetizer-1",
+      "description": "Bruschetta with tomatoes",
+      "imageUrl": "https://picsum.photos/seed/appetizer-1/400/300",
+      "imageHint": "bruschetta tomatoes"
+    },
+    {
+      "id": "appetizer-2",
+      "description": "Caprese salad skewers",
+      "imageUrl": "https://picsum.photos/seed/appetizer-2/400/300",
+      "imageHint": "caprese salad"
+    },
+    {
+      "id": "main-1",
+      "description": "Grilled salmon steak",
+      "imageUrl": "https://picsum.photos/seed/main-1/400/300",
+      "imageHint": "grilled salmon"
+    },
+    {
+      "id": "main-2",
+      "description": "Ribeye steak with vegetables",
+      "imageUrl": "https://picsum.photos/seed/main-2/400/300",
+      "imageHint": "ribeye steak"
+    },
+    {
+      "id": "dessert-1",
+      "description": "Chocolate lava cake",
+      "imageUrl": "https://picsum.photos/seed/dessert-1/400/300",
+      "imageHint": "lava cake"
+    },
+    {
+      "id": "dessert-2",
+      "description": "Cheesecake with berry topping",
+      "imageUrl": "https://picsum.photos/seed/dessert-2/400/300",
+      "imageHint": "cheesecake berry"
+    },
+    {
+      "id": "drink-1",
+      "description": "Red wine",
+      "imageUrl": "https://picsum.photos/seed/drink-1/400/300",
+      "imageHint": "red wine"
+    },
+    {
+      "id": "drink-2",
+      "description": "Cocktail drink",
+      "imageUrl": "https://picsum.photos/seed/drink-2/400/300",
+      "imageHint": "cocktail drink"
+    },
+    {
+      "id": "event-space",
+      "description": "Elegant event space setup",
+      "imageUrl": "https://picsum.photos/seed/event-space/600/400",
+      "imageHint": "event venue"
+    },
+    {
+      "id": "map",
+      "description": "Location map",
+      "imageUrl": "https://picsum.photos/seed/map-placeholder/600/400",
+      "imageHint": "city map"
+    }
+  ]
 }
