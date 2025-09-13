@@ -62,7 +62,7 @@ export default function LandingPage() {
           <div className="relative z-10 flex h-full flex-col items-center justify-center text-center text-white">
             <div className="container mx-auto px-4 md:px-6 animate-in fade-in slide-in-from-bottom-12 duration-1000">
               <h1 className="font-headline text-5xl font-bold tracking-tight md:text-7xl lg:text-8xl">
-                Ember Eats
+                Velvet Room
               </h1>
               <p className="mt-4 max-w-2xl text-lg md:text-xl">
                 Where every bite tells a story of passion and flavor.

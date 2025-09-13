@@ -36,7 +36,7 @@ export function Header() {
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="#home" className="flex items-center gap-2">
           <ChefHat className="h-8 w-8 text-primary" />
-          <span className="text-2xl font-headline font-bold">Ember Eats</span>
+          <span className="text-2xl font-headline font-bold">Velvet Room</span>
         </Link>
 
         {/* Desktop Navigation */}
@@ -68,7 +68,7 @@ export function Header() {
               <div className="flex flex-col gap-8 p-6">
                 <Link href="#home" className="flex items-center gap-2 self-start" onClick={() => setIsMobileMenuOpen(false)}>
                   <ChefHat className="h-8 w-8 text-primary" />
-                  <span className="text-2xl font-headline font-bold">Ember Eats</span>
+                  <span className="text-2xl font-headline font-bold">Velvet Room</span>
                 </Link>
                 <nav className="flex flex-col gap-6">
                   {navLinks.map((link) => (

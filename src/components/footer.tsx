@@ -13,7 +13,7 @@ export function Footer() {
         <div className="flex flex-col gap-4">
           <Link href="#home" className="flex items-center gap-2">
             <ChefHat className="h-8 w-8 text-primary" />
-            <span className="text-2xl font-headline font-bold">Ember Eats</span>
+            <span className="text-2xl font-headline font-bold">Velvet Room</span>
           </Link>
           <p className="text-muted-foreground">
             Experience culinary excellence and warm hospitality.
@@ -57,7 +57,7 @@ export function Footer() {
       <div className="border-t">
         <div className="container mx-auto flex flex-wrap items-center justify-between gap-4 px-4 py-6 md:px-6">
           <p className="text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} Ember Eats. All rights reserved.
+            &copy; {new Date().getFullYear()} Velvet Room. All rights reserved.
           </p>
           <div className="flex gap-4">
             <Link href="#" className="text-sm text-muted-foreground hover:text-primary">Privacy Policy</Link>

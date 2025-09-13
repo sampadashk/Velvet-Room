@@ -21,7 +21,7 @@ export const menu: MenuCategory[] = [
         imageId: "appetizer-1",
       },
       {
-        name: "Ember Bruschetta",
+        name: "Velvet Bruschetta",
         description: "Toasted artisan bread topped with roasted tomatoes, basil, garlic, and a balsamic glaze.",
         price: "$12",
         imageId: "appetizer-2",
@@ -72,7 +72,7 @@ export const menu: MenuCategory[] = [
         imageId: "drink-1",
       },
       {
-        name: "Ember Old Fashioned",
+        name: "Velvet Old Fashioned",
         description: "A classic cocktail with a smoky twist, featuring premium bourbon and a hint of orange.",
         price: "$15",
         imageId: "drink-2",
@@ -84,5 +84,5 @@ export const menu: MenuCategory[] = [
 export const contactInfo = {
   address: "123 Gourmet Lane, Foodie City, FC 98765",
   phone: "(123) 456-7890",
-  email: "contact@embereats.com",
+  email: "contact@velvetroom.com",
 };
